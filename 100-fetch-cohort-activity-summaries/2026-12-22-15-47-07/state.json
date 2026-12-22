@@ -1,0 +1,2347 @@
+{
+  "startDate": "2026-12-22T15:47:07.185Z",
+  "completionDate": "2026-12-22T15:56:08.007Z",
+  "completionError": null,
+  "unresolved": {},
+  "resolved": {
+    "0067ab1f-4870-4ef8-a33f-bee9fad0c87e": {
+      "task": {
+        "id": "0067ab1f-4870-4ef8-a33f-bee9fad0c87e",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "hiyach28",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "01005219-0b15-47ad-81ca-4925c6d8bc06": {
+      "task": {
+        "id": "01005219-0b15-47ad-81ca-4925c6d8bc06",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "itvi-1234",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "0155adf0-83d8-4613-a4a9-22e90d01fe9a": {
+      "task": {
+        "id": "0155adf0-83d8-4613-a4a9-22e90d01fe9a",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "avinxshKD",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "021a3a0b-bac7-4909-b45c-1a8c104eae12": {
+      "task": {
+        "id": "021a3a0b-bac7-4909-b45c-1a8c104eae12",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "arpit529srivastava",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "02318f63-0e4d-4b56-8b1f-c82277da7d66": {
+      "task": {
+        "id": "02318f63-0e4d-4b56-8b1f-c82277da7d66",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "devGPP23",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "031cc222-c71a-4ad6-9554-c03ee9bdd6b5": {
+      "task": {
+        "id": "031cc222-c71a-4ad6-9554-c03ee9bdd6b5",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "BITLiutianyang",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "039530bc-8242-4192-bf3c-087798f9a204": {
+      "task": {
+        "id": "039530bc-8242-4192-bf3c-087798f9a204",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Divyansh200102",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "05c5195a-6818-4ac5-8776-a4e8154f79f8": {
+      "task": {
+        "id": "05c5195a-6818-4ac5-8776-a4e8154f79f8",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "mohammedfirdouss",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "06b4cb30-4917-491c-999c-829dc938ccad": {
+      "task": {
+        "id": "06b4cb30-4917-491c-999c-829dc938ccad",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Utkarshpandey0001",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "0880615f-0b08-4954-b829-2f1972e2f25a": {
+      "task": {
+        "id": "0880615f-0b08-4954-b829-2f1972e2f25a",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "mdryaan",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      },
+      "debug": "{\n  \"query\": \"query GetSummary($username: String!, $since: DateTime!, $until: DateTime!) {\\n    rateLimit {\\n        cost\\n        limit\\n        nodeCount\\n        remaining\\n        resetAt\\n        used\\n    }\\n    user(login:$username){\\n        login\\n        name\\n        contributionsCollection(from:$since, to:$until){\\n            startedAt\\n            endedAt\\n            hasAnyContributions\\n\\n            totalCommitContributions\\n            totalIssueContributions\\n            totalPullRequestContributions\\n            totalPullRequestReviewContributions\\n\\n            totalRepositoriesWithContributedCommits\\n            totalRepositoriesWithContributedIssues\\n\\n\\n            commitContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                url\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                }\\n            }\\n            issueContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                    nodes{\\n                        issue{\\n                            number\\n                        }\\n                    }\\n                }\\n            }\\n            pullRequestContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                    nodes{\\n                        pullRequest{\\n                            number\\n                        }\\n                    }\\n                }\\n            }\\n            pullRequestReviewContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                    nodes{\\n                        pullRequestReview{\\n                            url\\n                            pullRequest{\\n                                number\\n                            }\\n                        }\\n                    }\\n                }\\n            }\\n        }\\n    }\\n}\",\n  \"variables\": {\n    \"username\": \"mdryaan\",\n    \"since\": \"2026-12-14T00:00:00.000Z\",\n    \"until\": \"2026-12-21T00:00:00.000Z\"\n  }\n}",
+      "nonCriticalError": {
+        "message": "Error in task 0880615f-0b08-4954-b829-2f1972e2f25a: Request failed due to following response errors:\n - Could not resolve to a User with the login of 'mdryaan'.. Headers: {\"access-control-allow-origin\":\"*\",\"access-control-expose-headers\":\"ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning\",\"connection\":\"close\",\"content-security-policy\":\"default-src 'none'\",\"content-type\":\"application/json; charset=utf-8\",\"date\":\"Tue, 22 Dec 2026 15:52:07 GMT\",\"referrer-policy\":\"origin-when-cross-origin, strict-origin-when-cross-origin\",\"server\":\"github.com\",\"strict-transport-security\":\"max-age=31536000; includeSubdomains; preload\",\"transfer-encoding\":\"chunked\",\"vary\":\"Accept-Encoding, Accept, X-Requested-With\",\"x-accepted-oauth-scopes\":\"repo\",\"x-content-type-options\":\"nosniff\",\"x-frame-options\":\"deny\",\"x-github-edge-region\":\"iad\",\"x-github-media-type\":\"github.v3; format=json\",\"x-github-request-id\":\"8C12:3B09C8:621CAB:11AC557:6B2A9CA7\",\"x-oauth-scopes\":\"public_repo, read:org, read:user, repo:status, user:email\",\"x-ratelimit-limit\":\"5000\",\"x-ratelimit-remaining\":\"4874\",\"x-ratelimit-reset\":\"1797958027\",\"x-ratelimit-resource\":\"graphql\",\"x-ratelimit-used\":\"126\",\"x-xss-protection\":\"0\"}. Error: Could not resolve to a User with the login of 'mdryaan'.. Data: {\"rateLimit\":{\"cost\":1,\"limit\":5000,\"nodeCount\":400,\"remaining\":4874,\"resetAt\":\"2026-12-22T16:47:07Z\",\"used\":126},\"user\":null}.",
+        "date": "2026-12-22T15:52:07.487Z"
+      }
+    },
+    "0a2a1a60-8dec-46d4-998a-68b1076e82a2": {
+      "task": {
+        "id": "0a2a1a60-8dec-46d4-998a-68b1076e82a2",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "NishchayRajput",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "0b1344de-4301-4b61-8d0d-b4e7cdb785e2": {
+      "task": {
+        "id": "0b1344de-4301-4b61-8d0d-b4e7cdb785e2",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Kunal1522",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "0c398443-c1a1-4d56-96a6-91ffc0721d84": {
+      "task": {
+        "id": "0c398443-c1a1-4d56-96a6-91ffc0721d84",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "a932846905",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "0d4d5e76-4e18-49a1-aac3-79137c2cd1d6": {
+      "task": {
+        "id": "0d4d5e76-4e18-49a1-aac3-79137c2cd1d6",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "debangi29",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "0ffd8d3b-707f-4158-b68e-fb3254705ef8": {
+      "task": {
+        "id": "0ffd8d3b-707f-4158-b68e-fb3254705ef8",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "harshitghagre",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "10c02f45-c763-4688-af99-017ccf6e37bd": {
+      "task": {
+        "id": "10c02f45-c763-4688-af99-017ccf6e37bd",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Rajesh-Nagarajan-11",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "11c43cfd-80f0-403e-8321-7599612b5d54": {
+      "task": {
+        "id": "11c43cfd-80f0-403e-8321-7599612b5d54",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "tushar743-ui",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "1271a1e0-c4ef-4522-b302-48713c0a9ad9": {
+      "task": {
+        "id": "1271a1e0-c4ef-4522-b302-48713c0a9ad9",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "wineshuga",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "128e1b75-69a3-4423-bf7d-aed6692526bc": {
+      "task": {
+        "id": "128e1b75-69a3-4423-bf7d-aed6692526bc",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "vitorfloriano",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "146ad5b5-a709-4069-b68a-58cd4bf87b32": {
+      "task": {
+        "id": "146ad5b5-a709-4069-b68a-58cd4bf87b32",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "shreesha001",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "1565df2c-0992-42a5-8929-a4ff79dda81f": {
+      "task": {
+        "id": "1565df2c-0992-42a5-8929-a4ff79dda81f",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "NAME-ASHWANIYADAV",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "165e9e23-4f15-4f5e-b21d-476c98240571": {
+      "task": {
+        "id": "165e9e23-4f15-4f5e-b21d-476c98240571",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "ghanshyam2005singh",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "17e019c6-23a8-42d3-b254-8e24f8def05d": {
+      "task": {
+        "id": "17e019c6-23a8-42d3-b254-8e24f8def05d",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "WHOIM1205",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "180ba2bc-5209-415c-9922-cd8a67ee2018": {
+      "task": {
+        "id": "180ba2bc-5209-415c-9922-cd8a67ee2018",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "ayushmaan-16",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "18c94103-5839-49fa-9a7c-1da84a35b2e0": {
+      "task": {
+        "id": "18c94103-5839-49fa-9a7c-1da84a35b2e0",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Ady0333",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "1ca874ca-ff90-4d02-8792-be50b623d800": {
+      "task": {
+        "id": "1ca874ca-ff90-4d02-8792-be50b623d800",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Lewis-panda",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "1ebf7c16-ee51-4a64-8817-52bf73477e2d": {
+      "task": {
+        "id": "1ebf7c16-ee51-4a64-8817-52bf73477e2d",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "suhaani-agarwal",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "1f9785f4-9559-4ad1-857c-d66979bdbae0": {
+      "task": {
+        "id": "1f9785f4-9559-4ad1-857c-d66979bdbae0",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "NSTKrishna",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "1fb639a7-30ab-4d72-a319-c05c74e4c83e": {
+      "task": {
+        "id": "1fb639a7-30ab-4d72-a319-c05c74e4c83e",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "alimx07",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "24e6c978-83f5-46cd-aa31-80ec1f375919": {
+      "task": {
+        "id": "24e6c978-83f5-46cd-aa31-80ec1f375919",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "agrawalcodes",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "24f84279-7b94-4fe2-be4a-147c9a6fec6f": {
+      "task": {
+        "id": "24f84279-7b94-4fe2-be4a-147c9a6fec6f",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "iwdie",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "2690494e-5505-4a40-a1f4-dd1c339e13ce": {
+      "task": {
+        "id": "2690494e-5505-4a40-a1f4-dd1c339e13ce",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "vishnukothakapu",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "27bc1f59-1ee9-4855-b0dc-6f923aa40e99": {
+      "task": {
+        "id": "27bc1f59-1ee9-4855-b0dc-6f923aa40e99",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "SargamPuram",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "2899fdeb-ff43-4494-8f5b-bcc533739cce": {
+      "task": {
+        "id": "2899fdeb-ff43-4494-8f5b-bcc533739cce",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "maishivamhoo123",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "2958370a-53d1-4297-9463-c75f91dc0901": {
+      "task": {
+        "id": "2958370a-53d1-4297-9463-c75f91dc0901",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "krishhna24",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "2994fc65-1ab8-4388-9c8a-79843f461d51": {
+      "task": {
+        "id": "2994fc65-1ab8-4388-9c8a-79843f461d51",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "devc007",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "332d5bc8-4ddc-401a-86d2-ac2850c9f647": {
+      "task": {
+        "id": "332d5bc8-4ddc-401a-86d2-ac2850c9f647",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "vg006",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "34c9d529-f97d-43b8-9d96-a1f05b5ff72b": {
+      "task": {
+        "id": "34c9d529-f97d-43b8-9d96-a1f05b5ff72b",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Athang69",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "369c55ed-6fb9-4b57-ae6b-79f322c4215b": {
+      "task": {
+        "id": "369c55ed-6fb9-4b57-ae6b-79f322c4215b",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "vedant21-oss",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "3786a24b-1d06-4af2-8a95-02a300c32910": {
+      "task": {
+        "id": "3786a24b-1d06-4af2-8a95-02a300c32910",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "NishantSinghhhhh",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "378d8f40-965a-40e6-85f2-5eb13e8c34bd": {
+      "task": {
+        "id": "378d8f40-965a-40e6-85f2-5eb13e8c34bd",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Lasse4",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "386abf4f-556b-4065-b459-5b21d997fcc9": {
+      "task": {
+        "id": "386abf4f-556b-4065-b459-5b21d997fcc9",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "krrish-sehgal",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "38bb2df3-f985-478d-9586-7c2b6b0be80f": {
+      "task": {
+        "id": "38bb2df3-f985-478d-9586-7c2b6b0be80f",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Srishti-j18",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "3f56f012-b257-4271-8d9d-f8da56ee51df": {
+      "task": {
+        "id": "3f56f012-b257-4271-8d9d-f8da56ee51df",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "MennyMo",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "3fc23197-00b9-406d-9c49-45f95bc3a31b": {
+      "task": {
+        "id": "3fc23197-00b9-406d-9c49-45f95bc3a31b",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "CodexRaunak",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "3fd66a1b-35d5-4126-bef9-3281cd5795fd": {
+      "task": {
+        "id": "3fd66a1b-35d5-4126-bef9-3281cd5795fd",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "swetalin-10",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "41a510e8-1ace-4ac4-839e-b7c09eceaafe": {
+      "task": {
+        "id": "41a510e8-1ace-4ac4-839e-b7c09eceaafe",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "ilp-sys",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      },
+      "debug": "{\n  \"query\": \"query GetSummary($username: String!, $since: DateTime!, $until: DateTime!) {\\n    rateLimit {\\n        cost\\n        limit\\n        nodeCount\\n        remaining\\n        resetAt\\n        used\\n    }\\n    user(login:$username){\\n        login\\n        name\\n        contributionsCollection(from:$since, to:$until){\\n            startedAt\\n            endedAt\\n            hasAnyContributions\\n\\n            totalCommitContributions\\n            totalIssueContributions\\n            totalPullRequestContributions\\n            totalPullRequestReviewContributions\\n\\n            totalRepositoriesWithContributedCommits\\n            totalRepositoriesWithContributedIssues\\n\\n\\n            commitContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                url\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                }\\n            }\\n            issueContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                    nodes{\\n                        issue{\\n                            number\\n                        }\\n                    }\\n                }\\n            }\\n            pullRequestContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                    nodes{\\n                        pullRequest{\\n                            number\\n                        }\\n                    }\\n                }\\n            }\\n            pullRequestReviewContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                    nodes{\\n                        pullRequestReview{\\n                            url\\n                            pullRequest{\\n                                number\\n                            }\\n                        }\\n                    }\\n                }\\n            }\\n        }\\n    }\\n}\",\n  \"variables\": {\n    \"username\": \"ilp-sys\",\n    \"since\": \"2026-12-14T00:00:00.000Z\",\n    \"until\": \"2026-12-21T00:00:00.000Z\"\n  }\n}",
+      "nonCriticalError": {
+        "message": "Error in task 41a510e8-1ace-4ac4-839e-b7c09eceaafe: Request failed due to following response errors:\n - Could not resolve to a User with the login of 'ilp-sys'.. Headers: {\"access-control-allow-origin\":\"*\",\"access-control-expose-headers\":\"ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning\",\"connection\":\"close\",\"content-security-policy\":\"default-src 'none'\",\"content-type\":\"application/json; charset=utf-8\",\"date\":\"Tue, 22 Dec 2026 15:54:07 GMT\",\"referrer-policy\":\"origin-when-cross-origin, strict-origin-when-cross-origin\",\"server\":\"github.com\",\"strict-transport-security\":\"max-age=31536000; includeSubdomains; preload\",\"transfer-encoding\":\"chunked\",\"vary\":\"Accept-Encoding, Accept, X-Requested-With\",\"x-accepted-oauth-scopes\":\"repo\",\"x-content-type-options\":\"nosniff\",\"x-frame-options\":\"deny\",\"x-github-edge-region\":\"eastus\",\"x-github-media-type\":\"github.v3; format=json\",\"x-github-request-id\":\"8C13:2EAFE:65694E:733FCF:6B2A9D1F\",\"x-oauth-scopes\":\"public_repo, read:org, read:user, repo:status, user:email\",\"x-ratelimit-limit\":\"5000\",\"x-ratelimit-remaining\":\"4951\",\"x-ratelimit-reset\":\"1797958187\",\"x-ratelimit-resource\":\"graphql\",\"x-ratelimit-used\":\"49\",\"x-xss-protection\":\"0\"}. Error: Could not resolve to a User with the login of 'ilp-sys'.. Data: {\"rateLimit\":{\"cost\":1,\"limit\":5000,\"nodeCount\":400,\"remaining\":4951,\"resetAt\":\"2026-12-22T16:49:47Z\",\"used\":49},\"user\":null}.",
+        "date": "2026-12-22T15:54:07.617Z"
+      }
+    },
+    "42b7227e-723d-4c6c-8be8-1c5efb505ef2": {
+      "task": {
+        "id": "42b7227e-723d-4c6c-8be8-1c5efb505ef2",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "SoumyaRaikwar",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "42e28e68-831b-4307-b7be-3a0fdc45d4e3": {
+      "task": {
+        "id": "42e28e68-831b-4307-b7be-3a0fdc45d4e3",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "kunaldevsahu",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "43914d06-10c4-42e3-b0ef-1ea5320917fd": {
+      "task": {
+        "id": "43914d06-10c4-42e3-b0ef-1ea5320917fd",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Sbragul26",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "45137c6c-fdbb-4982-819b-8904d860d7a8": {
+      "task": {
+        "id": "45137c6c-fdbb-4982-819b-8904d860d7a8",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "togettoyou",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "457c691d-bb6c-4046-85f4-94c1595bb834": {
+      "task": {
+        "id": "457c691d-bb6c-4046-85f4-94c1595bb834",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "aaa-aashna",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "491d93e6-32f2-4492-86e8-698e3a8a5115": {
+      "task": {
+        "id": "491d93e6-32f2-4492-86e8-698e3a8a5115",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Joshna907",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "4dec4d70-d94a-4a4d-a79a-c5111de8e38b": {
+      "task": {
+        "id": "4dec4d70-d94a-4a4d-a79a-c5111de8e38b",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Wang-Yan-Hao",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "4e2ea679-d19f-4f02-9975-369ed33694a0": {
+      "task": {
+        "id": "4e2ea679-d19f-4f02-9975-369ed33694a0",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "RushabhMehta2005",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "540625c3-9a90-4b3d-9b95-4569b92c1d1d": {
+      "task": {
+        "id": "540625c3-9a90-4b3d-9b95-4569b92c1d1d",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "riahtgl",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "54f5cf3e-69e4-43fa-830c-0da6d5951f0a": {
+      "task": {
+        "id": "54f5cf3e-69e4-43fa-830c-0da6d5951f0a",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "ADITYA-CODE-SOURCE",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "5549c228-c6f3-445f-85f8-1c8cfdd10dc6": {
+      "task": {
+        "id": "5549c228-c6f3-445f-85f8-1c8cfdd10dc6",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "RajPrakash681",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "554a461c-986f-4a24-b43b-11fb9cac0625": {
+      "task": {
+        "id": "554a461c-986f-4a24-b43b-11fb9cac0625",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "zjteee",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "56149fe1-fa16-4dfa-b03c-0474b9de4ed7": {
+      "task": {
+        "id": "56149fe1-fa16-4dfa-b03c-0474b9de4ed7",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Sridhar1030",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "569722f3-d971-478d-9512-86a96f87f8bf": {
+      "task": {
+        "id": "569722f3-d971-478d-9512-86a96f87f8bf",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "dakshhhhh16",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "58299693-64bd-47c3-8c8b-cb95b66805d7": {
+      "task": {
+        "id": "58299693-64bd-47c3-8c8b-cb95b66805d7",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Maanvi212006",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "5aee984c-96b4-44cf-959c-89e0491c5906": {
+      "task": {
+        "id": "5aee984c-96b4-44cf-959c-89e0491c5906",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Jonny-ee",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "5f70f41a-3158-4f0a-8f98-fa6050d8c2d9": {
+      "task": {
+        "id": "5f70f41a-3158-4f0a-8f98-fa6050d8c2d9",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "dolliecoder",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "6025413c-7e3b-42da-a09c-e2c3f133e75f": {
+      "task": {
+        "id": "6025413c-7e3b-42da-a09c-e2c3f133e75f",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "charity1475",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "60499286-a19b-410b-a5a9-b0b4feb5bd4f": {
+      "task": {
+        "id": "60499286-a19b-410b-a5a9-b0b4feb5bd4f",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "ken6078",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "60581fd5-42e1-425c-b15c-c9b598d5fd7b": {
+      "task": {
+        "id": "60581fd5-42e1-425c-b15c-c9b598d5fd7b",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "miantalha45",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "60fb2e9a-97a5-48b3-a043-0cb81e872d43": {
+      "task": {
+        "id": "60fb2e9a-97a5-48b3-a043-0cb81e872d43",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Vatsalpatni73",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "61b7ea04-4f07-40fe-9764-5ec29621951f": {
+      "task": {
+        "id": "61b7ea04-4f07-40fe-9764-5ec29621951f",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "ddc-baiye",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "67339823-a67f-44b2-a986-b9802be4efd1": {
+      "task": {
+        "id": "67339823-a67f-44b2-a986-b9802be4efd1",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "cotishq",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "689832e8-bade-4223-be5c-29871b442a17": {
+      "task": {
+        "id": "689832e8-bade-4223-be5c-29871b442a17",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Denyme24",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "68bfc3dd-10c1-4c13-abca-5637965e5a66": {
+      "task": {
+        "id": "68bfc3dd-10c1-4c13-abca-5637965e5a66",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "sanjay7178",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "68d25c9d-4ea4-4640-802b-43fcc39a878a": {
+      "task": {
+        "id": "68d25c9d-4ea4-4640-802b-43fcc39a878a",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "mudit06mah",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "6bd1ff21-a50b-4811-8cfc-6b38051a91d5": {
+      "task": {
+        "id": "6bd1ff21-a50b-4811-8cfc-6b38051a91d5",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "HeavenTonight",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "6c07b45c-a73f-4243-8ae0-3ad37ede64f7": {
+      "task": {
+        "id": "6c07b45c-a73f-4243-8ae0-3ad37ede64f7",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "NomadXD",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "6d098bd0-3b84-4a53-8058-db81ad61c9b0": {
+      "task": {
+        "id": "6d098bd0-3b84-4a53-8058-db81ad61c9b0",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "amh1k",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "6e7f6e08-8645-4524-8a24-2371117c533c": {
+      "task": {
+        "id": "6e7f6e08-8645-4524-8a24-2371117c533c",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "AR21SM",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "70068c26-96de-456c-8747-11267b438b69": {
+      "task": {
+        "id": "70068c26-96de-456c-8747-11267b438b69",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "akhilmukkara",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "72614a90-701e-4e4e-bda1-49be7e4422ee": {
+      "task": {
+        "id": "72614a90-701e-4e4e-bda1-49be7e4422ee",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "sksingh2005",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "7343eb0e-ad96-44ea-b921-2f410999cea6": {
+      "task": {
+        "id": "7343eb0e-ad96-44ea-b921-2f410999cea6",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Tushar240503",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      },
+      "debug": "{\n  \"query\": \"query GetSummary($username: String!, $since: DateTime!, $until: DateTime!) {\\n    rateLimit {\\n        cost\\n        limit\\n        nodeCount\\n        remaining\\n        resetAt\\n        used\\n    }\\n    user(login:$username){\\n        login\\n        name\\n        contributionsCollection(from:$since, to:$until){\\n            startedAt\\n            endedAt\\n            hasAnyContributions\\n\\n            totalCommitContributions\\n            totalIssueContributions\\n            totalPullRequestContributions\\n            totalPullRequestReviewContributions\\n\\n            totalRepositoriesWithContributedCommits\\n            totalRepositoriesWithContributedIssues\\n\\n\\n            commitContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                url\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                }\\n            }\\n            issueContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                    nodes{\\n                        issue{\\n                            number\\n                        }\\n                    }\\n                }\\n            }\\n            pullRequestContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                    nodes{\\n                        pullRequest{\\n                            number\\n                        }\\n                    }\\n                }\\n            }\\n            pullRequestReviewContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                    nodes{\\n                        pullRequestReview{\\n                            url\\n                            pullRequest{\\n                                number\\n                            }\\n                        }\\n                    }\\n                }\\n            }\\n        }\\n    }\\n}\",\n  \"variables\": {\n    \"username\": \"Tushar240503\",\n    \"since\": \"2026-12-14T00:00:00.000Z\",\n    \"until\": \"2026-12-21T00:00:00.000Z\"\n  }\n}",
+      "nonCriticalError": {
+        "message": "Error in task 7343eb0e-ad96-44ea-b921-2f410999cea6: Request failed due to following response errors:\n - Could not resolve to a User with the login of 'Tushar240503'.. Headers: {\"access-control-allow-origin\":\"*\",\"access-control-expose-headers\":\"ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning\",\"connection\":\"close\",\"content-security-policy\":\"default-src 'none'\",\"content-type\":\"application/json; charset=utf-8\",\"date\":\"Tue, 22 Dec 2026 15:50:07 GMT\",\"referrer-policy\":\"origin-when-cross-origin, strict-origin-when-cross-origin\",\"server\":\"github.com\",\"strict-transport-security\":\"max-age=31536000; includeSubdomains; preload\",\"transfer-encoding\":\"chunked\",\"vary\":\"Accept-Encoding, Accept, X-Requested-With\",\"x-accepted-oauth-scopes\":\"repo\",\"x-content-type-options\":\"nosniff\",\"x-frame-options\":\"deny\",\"x-github-edge-region\":\"iad\",\"x-github-media-type\":\"github.v3; format=json\",\"x-github-request-id\":\"8C12:3B09C8:5F4D36:1129CD6:6B2A9C2F\",\"x-oauth-scopes\":\"public_repo, read:org, read:user, repo:status, user:email\",\"x-ratelimit-limit\":\"5000\",\"x-ratelimit-remaining\":\"4929\",\"x-ratelimit-reset\":\"1797958027\",\"x-ratelimit-resource\":\"graphql\",\"x-ratelimit-used\":\"71\",\"x-xss-protection\":\"0\"}. Error: Could not resolve to a User with the login of 'Tushar240503'.. Data: {\"rateLimit\":{\"cost\":1,\"limit\":5000,\"nodeCount\":400,\"remaining\":4929,\"resetAt\":\"2026-12-22T16:47:07Z\",\"used\":71},\"user\":null}.",
+        "date": "2026-12-22T15:50:07.498Z"
+      }
+    },
+    "73b0d7a8-6196-4c66-a30f-d3dd61e9e4cd": {
+      "task": {
+        "id": "73b0d7a8-6196-4c66-a30f-d3dd61e9e4cd",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Shivam-1827",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "75098c1a-d368-4b00-947f-4e22866c3c19": {
+      "task": {
+        "id": "75098c1a-d368-4b00-947f-4e22866c3c19",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Neha-Nimsatkar",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "75964ef9-4318-4bc6-a555-26bc271cb675": {
+      "task": {
+        "id": "75964ef9-4318-4bc6-a555-26bc271cb675",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "hxrshxz",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "76c4b500-f23e-416d-8fdc-3a40e6e44c27": {
+      "task": {
+        "id": "76c4b500-f23e-416d-8fdc-3a40e6e44c27",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "victoriacheng15",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "78153b30-1cd5-499b-a017-fc6a48c72891": {
+      "task": {
+        "id": "78153b30-1cd5-499b-a017-fc6a48c72891",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "pragnyakhandelwal",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "785878ee-6c12-499a-81d4-85ced8ac877f": {
+      "task": {
+        "id": "785878ee-6c12-499a-81d4-85ced8ac877f",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Parship12",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      },
+      "debug": "{\n  \"query\": \"query GetSummary($username: String!, $since: DateTime!, $until: DateTime!) {\\n    rateLimit {\\n        cost\\n        limit\\n        nodeCount\\n        remaining\\n        resetAt\\n        used\\n    }\\n    user(login:$username){\\n        login\\n        name\\n        contributionsCollection(from:$since, to:$until){\\n            startedAt\\n            endedAt\\n            hasAnyContributions\\n\\n            totalCommitContributions\\n            totalIssueContributions\\n            totalPullRequestContributions\\n            totalPullRequestReviewContributions\\n\\n            totalRepositoriesWithContributedCommits\\n            totalRepositoriesWithContributedIssues\\n\\n\\n            commitContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                url\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                }\\n            }\\n            issueContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                    nodes{\\n                        issue{\\n                            number\\n                        }\\n                    }\\n                }\\n            }\\n            pullRequestContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                    nodes{\\n                        pullRequest{\\n                            number\\n                        }\\n                    }\\n                }\\n            }\\n            pullRequestReviewContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                    nodes{\\n                        pullRequestReview{\\n                            url\\n                            pullRequest{\\n                                number\\n                            }\\n                        }\\n                    }\\n                }\\n            }\\n        }\\n    }\\n}\",\n  \"variables\": {\n    \"username\": \"Parship12\",\n    \"since\": \"2026-12-14T00:00:00.000Z\",\n    \"until\": \"2026-12-21T00:00:00.000Z\"\n  }\n}",
+      "nonCriticalError": {
+        "message": "Error in task 785878ee-6c12-499a-81d4-85ced8ac877f: Request failed due to following response errors:\n - Could not resolve to a User with the login of 'Parship12'.. Headers: {\"access-control-allow-origin\":\"*\",\"access-control-expose-headers\":\"ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning\",\"connection\":\"close\",\"content-security-policy\":\"default-src 'none'\",\"content-type\":\"application/json; charset=utf-8\",\"date\":\"Tue, 22 Dec 2026 15:50:07 GMT\",\"referrer-policy\":\"origin-when-cross-origin, strict-origin-when-cross-origin\",\"server\":\"github.com\",\"strict-transport-security\":\"max-age=31536000; includeSubdomains; preload\",\"transfer-encoding\":\"chunked\",\"vary\":\"Accept-Encoding, Accept, X-Requested-With\",\"x-accepted-oauth-scopes\":\"repo\",\"x-content-type-options\":\"nosniff\",\"x-frame-options\":\"deny\",\"x-github-edge-region\":\"iad\",\"x-github-media-type\":\"github.v3; format=json\",\"x-github-request-id\":\"8C11:C00A9:B97255:218F2DF:6B2A9C2F\",\"x-oauth-scopes\":\"public_repo, read:org, read:user, repo:status, user:email\",\"x-ratelimit-limit\":\"5000\",\"x-ratelimit-remaining\":\"4930\",\"x-ratelimit-reset\":\"1797958027\",\"x-ratelimit-resource\":\"graphql\",\"x-ratelimit-used\":\"70\",\"x-xss-protection\":\"0\"}. Error: Could not resolve to a User with the login of 'Parship12'.. Data: {\"rateLimit\":{\"cost\":1,\"limit\":5000,\"nodeCount\":400,\"remaining\":4930,\"resetAt\":\"2026-12-22T16:47:07Z\",\"used\":70},\"user\":null}.",
+        "date": "2026-12-22T15:50:07.501Z"
+      }
+    },
+    "7897ae89-c0bc-44a1-903b-c9244cf0783f": {
+      "task": {
+        "id": "7897ae89-c0bc-44a1-903b-c9244cf0783f",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "rishiraj38",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "78b147e0-c986-4d54-bf42-47af770227d4": {
+      "task": {
+        "id": "78b147e0-c986-4d54-bf42-47af770227d4",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "SunsetB612",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "7a1f590f-d221-47d1-bb78-da0c660a4a03": {
+      "task": {
+        "id": "7a1f590f-d221-47d1-bb78-da0c660a4a03",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "mie313",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "7c7227dd-50fc-45b0-b6ad-0fcf68be219f": {
+      "task": {
+        "id": "7c7227dd-50fc-45b0-b6ad-0fcf68be219f",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Me-Priyank",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "7eceecfb-6854-46f4-a540-030340ba83ed": {
+      "task": {
+        "id": "7eceecfb-6854-46f4-a540-030340ba83ed",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "kaffie-1517",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "8235660c-07e9-45a2-8dda-5b3ef9af4640": {
+      "task": {
+        "id": "8235660c-07e9-45a2-8dda-5b3ef9af4640",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "ambahman",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      },
+      "debug": "{\n  \"query\": \"query GetSummary($username: String!, $since: DateTime!, $until: DateTime!) {\\n    rateLimit {\\n        cost\\n        limit\\n        nodeCount\\n        remaining\\n        resetAt\\n        used\\n    }\\n    user(login:$username){\\n        login\\n        name\\n        contributionsCollection(from:$since, to:$until){\\n            startedAt\\n            endedAt\\n            hasAnyContributions\\n\\n            totalCommitContributions\\n            totalIssueContributions\\n            totalPullRequestContributions\\n            totalPullRequestReviewContributions\\n\\n            totalRepositoriesWithContributedCommits\\n            totalRepositoriesWithContributedIssues\\n\\n\\n            commitContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                url\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                }\\n            }\\n            issueContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                    nodes{\\n                        issue{\\n                            number\\n                        }\\n                    }\\n                }\\n            }\\n            pullRequestContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                    nodes{\\n                        pullRequest{\\n                            number\\n                        }\\n                    }\\n                }\\n            }\\n            pullRequestReviewContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                    nodes{\\n                        pullRequestReview{\\n                            url\\n                            pullRequest{\\n                                number\\n                            }\\n                        }\\n                    }\\n                }\\n            }\\n        }\\n    }\\n}\",\n  \"variables\": {\n    \"username\": \"ambahman\",\n    \"since\": \"2026-12-14T00:00:00.000Z\",\n    \"until\": \"2026-12-21T00:00:00.000Z\"\n  }\n}",
+      "nonCriticalError": {
+        "message": "Error in task 8235660c-07e9-45a2-8dda-5b3ef9af4640: Request failed due to following response errors:\n - Could not resolve to a User with the login of 'ambahman'.. Headers: {\"access-control-allow-origin\":\"*\",\"access-control-expose-headers\":\"ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning\",\"connection\":\"close\",\"content-security-policy\":\"default-src 'none'\",\"content-type\":\"application/json; charset=utf-8\",\"date\":\"Tue, 22 Dec 2026 15:55:27 GMT\",\"referrer-policy\":\"origin-when-cross-origin, strict-origin-when-cross-origin\",\"server\":\"github.com\",\"strict-transport-security\":\"max-age=31536000; includeSubdomains; preload\",\"transfer-encoding\":\"chunked\",\"vary\":\"Accept-Encoding, Accept, X-Requested-With\",\"x-accepted-oauth-scopes\":\"repo\",\"x-content-type-options\":\"nosniff\",\"x-frame-options\":\"deny\",\"x-github-edge-region\":\"iad\",\"x-github-media-type\":\"github.v3; format=json\",\"x-github-request-id\":\"8C11:C00A9:C1F5A8:2318E8E:6B2A9D6F\",\"x-oauth-scopes\":\"public_repo, read:org, read:user, repo:status, user:email\",\"x-ratelimit-limit\":\"5000\",\"x-ratelimit-remaining\":\"4640\",\"x-ratelimit-reset\":\"1797958027\",\"x-ratelimit-resource\":\"graphql\",\"x-ratelimit-used\":\"360\",\"x-xss-protection\":\"0\"}. Error: Could not resolve to a User with the login of 'ambahman'.. Data: {\"rateLimit\":{\"cost\":1,\"limit\":5000,\"nodeCount\":400,\"remaining\":4640,\"resetAt\":\"2026-12-22T16:47:07Z\",\"used\":360},\"user\":null}.",
+        "date": "2026-12-22T15:55:27.728Z"
+      }
+    },
+    "829299ca-97f0-49cf-8019-da633c6b8395": {
+      "task": {
+        "id": "829299ca-97f0-49cf-8019-da633c6b8395",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "mrinalchaturvedi27",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "837c3023-fda1-46fc-a784-b5251d4a014e": {
+      "task": {
+        "id": "837c3023-fda1-46fc-a784-b5251d4a014e",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "amazingakai",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "84a07ef8-6ec4-4576-9879-a2456df3b7f6": {
+      "task": {
+        "id": "84a07ef8-6ec4-4576-9879-a2456df3b7f6",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "rakshityadav1868",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "89a01a8f-234e-46e4-8b77-3f054bc0b1be": {
+      "task": {
+        "id": "89a01a8f-234e-46e4-8b77-3f054bc0b1be",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "oxidaner",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "8a27cab9-a1dc-4016-973b-98b47d0d1cad": {
+      "task": {
+        "id": "8a27cab9-a1dc-4016-973b-98b47d0d1cad",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "boshilin123",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "8b1ec4f6-b870-42d8-bda3-dbc99a4bd45c": {
+      "task": {
+        "id": "8b1ec4f6-b870-42d8-bda3-dbc99a4bd45c",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "mahil-2040",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "8d9cce40-3a47-47a6-8642-1df724b435ba": {
+      "task": {
+        "id": "8d9cce40-3a47-47a6-8642-1df724b435ba",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "kube-gopher",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "8ecb359b-b730-43b5-8cd0-ac3fcd6bed3f": {
+      "task": {
+        "id": "8ecb359b-b730-43b5-8cd0-ac3fcd6bed3f",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Chayandass",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "90393793-08ef-4679-a73e-e0f2016664de": {
+      "task": {
+        "id": "90393793-08ef-4679-a73e-e0f2016664de",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "7h3-3mp7y-m4n",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "934ebf76-7ce2-4bea-ab9b-86163286caec": {
+      "task": {
+        "id": "934ebf76-7ce2-4bea-ab9b-86163286caec",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "IceCodeBear",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "936a098a-8a25-4b83-9498-f290b5eead28": {
+      "task": {
+        "id": "936a098a-8a25-4b83-9498-f290b5eead28",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "mastermaxx03",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "94320f14-1a77-4ecb-937f-052a4d86fa11": {
+      "task": {
+        "id": "94320f14-1a77-4ecb-937f-052a4d86fa11",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "labdhiongithub7",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "9445c33b-171f-49a1-aa14-f8ee0ff0e582": {
+      "task": {
+        "id": "9445c33b-171f-49a1-aa14-f8ee0ff0e582",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "k1chik",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      },
+      "debug": "{\n  \"query\": \"query GetSummary($username: String!, $since: DateTime!, $until: DateTime!) {\\n    rateLimit {\\n        cost\\n        limit\\n        nodeCount\\n        remaining\\n        resetAt\\n        used\\n    }\\n    user(login:$username){\\n        login\\n        name\\n        contributionsCollection(from:$since, to:$until){\\n            startedAt\\n            endedAt\\n            hasAnyContributions\\n\\n            totalCommitContributions\\n            totalIssueContributions\\n            totalPullRequestContributions\\n            totalPullRequestReviewContributions\\n\\n            totalRepositoriesWithContributedCommits\\n            totalRepositoriesWithContributedIssues\\n\\n\\n            commitContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                url\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                }\\n            }\\n            issueContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                    nodes{\\n                        issue{\\n                            number\\n                        }\\n                    }\\n                }\\n            }\\n            pullRequestContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                    nodes{\\n                        pullRequest{\\n                            number\\n                        }\\n                    }\\n                }\\n            }\\n            pullRequestReviewContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                    nodes{\\n                        pullRequestReview{\\n                            url\\n                            pullRequest{\\n                                number\\n                            }\\n                        }\\n                    }\\n                }\\n            }\\n        }\\n    }\\n}\",\n  \"variables\": {\n    \"username\": \"k1chik\",\n    \"since\": \"2026-12-14T00:00:00.000Z\",\n    \"until\": \"2026-12-21T00:00:00.000Z\"\n  }\n}",
+      "nonCriticalError": {
+        "message": "Error in task 9445c33b-171f-49a1-aa14-f8ee0ff0e582: Request failed due to following response errors:\n - Could not resolve to a User with the login of 'k1chik'.. Headers: {\"access-control-allow-origin\":\"*\",\"access-control-expose-headers\":\"ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning\",\"connection\":\"close\",\"content-security-policy\":\"default-src 'none'\",\"content-type\":\"application/json; charset=utf-8\",\"date\":\"Tue, 22 Dec 2026 15:48:47 GMT\",\"referrer-policy\":\"origin-when-cross-origin, strict-origin-when-cross-origin\",\"server\":\"github.com\",\"strict-transport-security\":\"max-age=31536000; includeSubdomains; preload\",\"transfer-encoding\":\"chunked\",\"vary\":\"Accept-Encoding, Accept, X-Requested-With\",\"x-accepted-oauth-scopes\":\"repo\",\"x-content-type-options\":\"nosniff\",\"x-frame-options\":\"deny\",\"x-github-edge-region\":\"eastus\",\"x-github-media-type\":\"github.v3; format=json\",\"x-github-request-id\":\"8C16:57478:6CB170:7A6F01:6B2A9BDF\",\"x-oauth-scopes\":\"public_repo, read:org, read:user, repo:status, user:email\",\"x-ratelimit-limit\":\"5000\",\"x-ratelimit-remaining\":\"4593\",\"x-ratelimit-reset\":\"1797954573\",\"x-ratelimit-resource\":\"graphql\",\"x-ratelimit-used\":\"407\",\"x-xss-protection\":\"0\"}. Error: Could not resolve to a User with the login of 'k1chik'.. Data: {\"rateLimit\":{\"cost\":1,\"limit\":5000,\"nodeCount\":400,\"remaining\":4593,\"resetAt\":\"2026-12-22T15:49:33Z\",\"used\":407},\"user\":null}.",
+        "date": "2026-12-22T15:48:47.503Z"
+      }
+    },
+    "991bd84e-3e5c-42c1-a1e3-b415a79698d6": {
+      "task": {
+        "id": "991bd84e-3e5c-42c1-a1e3-b415a79698d6",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "poox41",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "9986b0a1-7ffa-4555-aae3-b65f153f3223": {
+      "task": {
+        "id": "9986b0a1-7ffa-4555-aae3-b65f153f3223",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "loiht2",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "9ac45672-513f-49cb-914b-0700b1c8e3c8": {
+      "task": {
+        "id": "9ac45672-513f-49cb-914b-0700b1c8e3c8",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Amr-tmorot",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "9b352a9a-d4d1-4caa-a92b-97afee53b6d3": {
+      "task": {
+        "id": "9b352a9a-d4d1-4caa-a92b-97afee53b6d3",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "alokdangre",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "9c991c12-8dd8-43cf-b9a8-d12ab9923789": {
+      "task": {
+        "id": "9c991c12-8dd8-43cf-b9a8-d12ab9923789",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "wendy-ha18",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "9c9a460e-50b8-454a-a4dc-9b8047ea3da6": {
+      "task": {
+        "id": "9c9a460e-50b8-454a-a4dc-9b8047ea3da6",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "kirti763",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "9e8abbe4-e79a-4287-8430-a5cb17b399de": {
+      "task": {
+        "id": "9e8abbe4-e79a-4287-8430-a5cb17b399de",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Krishiv-Mahajan",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "a0e89b82-0ec2-428c-bc55-1b6b99a63365": {
+      "task": {
+        "id": "a0e89b82-0ec2-428c-bc55-1b6b99a63365",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "xonas1101",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "a1005d0a-0aa0-4fa0-9d2a-49e1c759cf15": {
+      "task": {
+        "id": "a1005d0a-0aa0-4fa0-9d2a-49e1c759cf15",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "bluayer",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "a1523d07-9f5b-4fc4-b19d-2598ba1454c1": {
+      "task": {
+        "id": "a1523d07-9f5b-4fc4-b19d-2598ba1454c1",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Dr-L-in",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "a486e86f-f450-47aa-acf2-e3f31f746fb3": {
+      "task": {
+        "id": "a486e86f-f450-47aa-acf2-e3f31f746fb3",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "xliuqq",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "a4f21020-4bf5-4990-986c-b36e1c78edde": {
+      "task": {
+        "id": "a4f21020-4bf5-4990-986c-b36e1c78edde",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "FAUST-BENCHOU",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "a6990686-b388-478b-96ec-e0e334d6baef": {
+      "task": {
+        "id": "a6990686-b388-478b-96ec-e0e334d6baef",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "SharanRP",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "a6db69d4-3fce-44ee-b577-cff40ef3daa1": {
+      "task": {
+        "id": "a6db69d4-3fce-44ee-b577-cff40ef3daa1",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "mahmoudmagdy1-1",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "a802b91a-7949-47e6-a511-63844c170ba4": {
+      "task": {
+        "id": "a802b91a-7949-47e6-a511-63844c170ba4",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "guan404ming",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "aaaf6a1e-a110-48a3-ad11-7dcad5e4602f": {
+      "task": {
+        "id": "aaaf6a1e-a110-48a3-ad11-7dcad5e4602f",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "vibhor-5",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "aaedf4cc-afa8-4039-bbe7-f17de6ccf554": {
+      "task": {
+        "id": "aaedf4cc-afa8-4039-bbe7-f17de6ccf554",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "AryanPrakhar",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "acf16b10-a0aa-4442-a20f-cbbfead48f49": {
+      "task": {
+        "id": "acf16b10-a0aa-4442-a20f-cbbfead48f49",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "pocopepe",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "ad9d9054-844f-4b80-9fcf-e54a50d6c2ba": {
+      "task": {
+        "id": "ad9d9054-844f-4b80-9fcf-e54a50d6c2ba",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "remo-lab",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "aedb35d9-45b3-4c50-8fb3-135b2825b5ad": {
+      "task": {
+        "id": "aedb35d9-45b3-4c50-8fb3-135b2825b5ad",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "sumanthd032",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "b1482ba6-5fb3-401d-82d2-d46afc370b91": {
+      "task": {
+        "id": "b1482ba6-5fb3-401d-82d2-d46afc370b91",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "lopster568",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "b27df617-3154-4594-b5d1-1be203c1702b": {
+      "task": {
+        "id": "b27df617-3154-4594-b5d1-1be203c1702b",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Sypher845",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "b2ad63ff-cac0-423a-9ee0-a2509798d9df": {
+      "task": {
+        "id": "b2ad63ff-cac0-423a-9ee0-a2509798d9df",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "VijetaPriya47",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "b31930b3-4cf4-49ce-89c8-e0edb8240fae": {
+      "task": {
+        "id": "b31930b3-4cf4-49ce-89c8-e0edb8240fae",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "AnmolxSingh",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "b413cb00-b0e8-4cc9-bf09-2315129d4c5f": {
+      "task": {
+        "id": "b413cb00-b0e8-4cc9-bf09-2315129d4c5f",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "zhuangzhewei09",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "b5f1cc5b-19b8-41e5-8729-4808cf77f8bf": {
+      "task": {
+        "id": "b5f1cc5b-19b8-41e5-8729-4808cf77f8bf",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Mike-4-prog",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "b74cd01f-e969-4020-96a9-171b0ee9ea05": {
+      "task": {
+        "id": "b74cd01f-e969-4020-96a9-171b0ee9ea05",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "pragati5-debug",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "b7dc5a36-3bc9-40ab-bb5c-309c6a4a5224": {
+      "task": {
+        "id": "b7dc5a36-3bc9-40ab-bb5c-309c6a4a5224",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "zmquan",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "b91d1ca5-4f1d-4e1f-a749-d17eb8eb92f0": {
+      "task": {
+        "id": "b91d1ca5-4f1d-4e1f-a749-d17eb8eb92f0",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "aditip149209",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "b929be3d-27d7-4a8e-8a00-0a498768b853": {
+      "task": {
+        "id": "b929be3d-27d7-4a8e-8a00-0a498768b853",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Anjali-Chauhan1",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "ba736a6e-56ef-4808-b1a0-3b809eb1754b": {
+      "task": {
+        "id": "ba736a6e-56ef-4808-b1a0-3b809eb1754b",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "iemAnshuman",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "bb62c5ca-c649-4ce1-9f85-dd1729178e19": {
+      "task": {
+        "id": "bb62c5ca-c649-4ce1-9f85-dd1729178e19",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Ankitsinghsisodya",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "bb99b206-6863-4e52-8abe-ece8f59483f6": {
+      "task": {
+        "id": "bb99b206-6863-4e52-8abe-ece8f59483f6",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "AnshulPatil2005",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "bc136206-9b90-4af1-a582-3a94dd0ef11b": {
+      "task": {
+        "id": "bc136206-9b90-4af1-a582-3a94dd0ef11b",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Aloui-Ikram",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "bd7089f8-7b73-4458-9f69-add96d2217ef": {
+      "task": {
+        "id": "bd7089f8-7b73-4458-9f69-add96d2217ef",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "shiverse94",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "c0b20812-1e1b-4baa-9488-0ee54c406c75": {
+      "task": {
+        "id": "c0b20812-1e1b-4baa-9488-0ee54c406c75",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "PragalvaXFREZ",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "c100fc5c-be9b-41ff-b632-f3ebc2306348": {
+      "task": {
+        "id": "c100fc5c-be9b-41ff-b632-f3ebc2306348",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Yeeaoo",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "c128b1b1-3932-4906-9990-70631c097767": {
+      "task": {
+        "id": "c128b1b1-3932-4906-9990-70631c097767",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Lukaaa525",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "c5e7be57-4f2f-4be8-809e-7bc04f8164a5": {
+      "task": {
+        "id": "c5e7be57-4f2f-4be8-809e-7bc04f8164a5",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "ZeroCoder-dot",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "c73d4615-9dfe-4350-928a-34046ba3726b": {
+      "task": {
+        "id": "c73d4615-9dfe-4350-928a-34046ba3726b",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "rahulshendre",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "c7be197f-7b8b-478f-82bd-edde5b184461": {
+      "task": {
+        "id": "c7be197f-7b8b-478f-82bd-edde5b184461",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Sanchit2662",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "c9d39d85-3c26-4fbb-ab16-df4b0eec34c1": {
+      "task": {
+        "id": "c9d39d85-3c26-4fbb-ab16-df4b0eec34c1",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "NIU-2025",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "cb2f9873-38c9-4059-bcd3-d7f02d8fa13c": {
+      "task": {
+        "id": "cb2f9873-38c9-4059-bcd3-d7f02d8fa13c",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "navaneeth-dev",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "cc6ae861-010d-4d0b-ac6d-ee79b8a14566": {
+      "task": {
+        "id": "cc6ae861-010d-4d0b-ac6d-ee79b8a14566",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "saurabhraghuvanshii",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "cda284c0-0f98-44bd-91e4-a1416959fb4d": {
+      "task": {
+        "id": "cda284c0-0f98-44bd-91e4-a1416959fb4d",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "sidneychang",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "cdab1f22-ec6a-4039-8bd9-6c4bd926ddfc": {
+      "task": {
+        "id": "cdab1f22-ec6a-4039-8bd9-6c4bd926ddfc",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "maxvishy",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "d06b2fc2-0519-4e75-85b0-7e51c3ec7110": {
+      "task": {
+        "id": "d06b2fc2-0519-4e75-85b0-7e51c3ec7110",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "aclfe",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "d0a44da5-0388-4bd0-98b4-315ad4ae6400": {
+      "task": {
+        "id": "d0a44da5-0388-4bd0-98b4-315ad4ae6400",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "ahmed-kamal2004",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "d1f98055-e5bd-4535-a5bd-6df4ab99da76": {
+      "task": {
+        "id": "d1f98055-e5bd-4535-a5bd-6df4ab99da76",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Nabil-Salah",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "d329fbd8-3ed7-41cf-b662-e35caea01e1b": {
+      "task": {
+        "id": "d329fbd8-3ed7-41cf-b662-e35caea01e1b",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Anamika1608",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "d3e6e86a-2462-4b4f-adfc-b1120151ca0f": {
+      "task": {
+        "id": "d3e6e86a-2462-4b4f-adfc-b1120151ca0f",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "suhaan-24",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "d43723bc-3809-41a7-93ab-038f28928cff": {
+      "task": {
+        "id": "d43723bc-3809-41a7-93ab-038f28928cff",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "portgasdyamato",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "d6b3d06f-2048-42b7-b1d2-445091d1a102": {
+      "task": {
+        "id": "d6b3d06f-2048-42b7-b1d2-445091d1a102",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Katotodan",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "d96fefef-ac8b-4b30-aba9-8f9f22afdfc4": {
+      "task": {
+        "id": "d96fefef-ac8b-4b30-aba9-8f9f22afdfc4",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "emmayusufu",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "da68fb71-01e3-45d4-97e8-21953b5d1872": {
+      "task": {
+        "id": "da68fb71-01e3-45d4-97e8-21953b5d1872",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "kash2104",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "da718d62-03aa-41f5-8a3a-c7fe84c512fd": {
+      "task": {
+        "id": "da718d62-03aa-41f5-8a3a-c7fe84c512fd",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "nailo2c",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      },
+      "debug": "{\n  \"query\": \"query GetSummary($username: String!, $since: DateTime!, $until: DateTime!) {\\n    rateLimit {\\n        cost\\n        limit\\n        nodeCount\\n        remaining\\n        resetAt\\n        used\\n    }\\n    user(login:$username){\\n        login\\n        name\\n        contributionsCollection(from:$since, to:$until){\\n            startedAt\\n            endedAt\\n            hasAnyContributions\\n\\n            totalCommitContributions\\n            totalIssueContributions\\n            totalPullRequestContributions\\n            totalPullRequestReviewContributions\\n\\n            totalRepositoriesWithContributedCommits\\n            totalRepositoriesWithContributedIssues\\n\\n\\n            commitContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                url\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                }\\n            }\\n            issueContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                    nodes{\\n                        issue{\\n                            number\\n                        }\\n                    }\\n                }\\n            }\\n            pullRequestContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                    nodes{\\n                        pullRequest{\\n                            number\\n                        }\\n                    }\\n                }\\n            }\\n            pullRequestReviewContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                    nodes{\\n                        pullRequestReview{\\n                            url\\n                            pullRequest{\\n                                number\\n                            }\\n                        }\\n                    }\\n                }\\n            }\\n        }\\n    }\\n}\",\n  \"variables\": {\n    \"username\": \"nailo2c\",\n    \"since\": \"2026-12-14T00:00:00.000Z\",\n    \"until\": \"2026-12-21T00:00:00.000Z\"\n  }\n}",
+      "nonCriticalError": {
+        "message": "Error in task da718d62-03aa-41f5-8a3a-c7fe84c512fd: Request failed due to following response errors:\n - Could not resolve to a User with the login of 'nailo2c'.. Headers: {\"access-control-allow-origin\":\"*\",\"access-control-expose-headers\":\"ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning\",\"connection\":\"close\",\"content-security-policy\":\"default-src 'none'\",\"content-type\":\"application/json; charset=utf-8\",\"date\":\"Tue, 22 Dec 2026 15:51:47 GMT\",\"referrer-policy\":\"origin-when-cross-origin, strict-origin-when-cross-origin\",\"server\":\"github.com\",\"strict-transport-security\":\"max-age=31536000; includeSubdomains; preload\",\"transfer-encoding\":\"chunked\",\"vary\":\"Accept-Encoding, Accept, X-Requested-With\",\"x-accepted-oauth-scopes\":\"repo\",\"x-content-type-options\":\"nosniff\",\"x-frame-options\":\"deny\",\"x-github-edge-region\":\"eastus\",\"x-github-media-type\":\"github.v3; format=json\",\"x-github-request-id\":\"8C11:E4482:69CE89:77A8F4:6B2A9C93\",\"x-oauth-scopes\":\"public_repo, read:org, read:user, repo:status, user:email\",\"x-ratelimit-limit\":\"5000\",\"x-ratelimit-remaining\":\"4880\",\"x-ratelimit-reset\":\"1797958027\",\"x-ratelimit-resource\":\"graphql\",\"x-ratelimit-used\":\"120\",\"x-xss-protection\":\"0\"}. Error: Could not resolve to a User with the login of 'nailo2c'.. Data: {\"rateLimit\":{\"cost\":1,\"limit\":5000,\"nodeCount\":400,\"remaining\":4880,\"resetAt\":\"2026-12-22T16:47:07Z\",\"used\":120},\"user\":null}.",
+        "date": "2026-12-22T15:51:47.471Z"
+      }
+    },
+    "da8e3ff9-34de-4573-be5f-e805016e45f5": {
+      "task": {
+        "id": "da8e3ff9-34de-4573-be5f-e805016e45f5",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "rawadhossain",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "db301a8a-802c-4831-917b-c65fe6f835eb": {
+      "task": {
+        "id": "db301a8a-802c-4831-917b-c65fe6f835eb",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "karthik120710",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "db4993b0-acad-4f73-b594-5b781cfd570e": {
+      "task": {
+        "id": "db4993b0-acad-4f73-b594-5b781cfd570e",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "khushiiagrawal",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "db781892-c2b3-4e18-a4cc-8a6cb493812e": {
+      "task": {
+        "id": "db781892-c2b3-4e18-a4cc-8a6cb493812e",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "tan90github",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "de02f192-079a-4fd0-a0f7-bac3fc787850": {
+      "task": {
+        "id": "de02f192-079a-4fd0-a0f7-bac3fc787850",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "asmit27rai",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "e12258a8-2db7-45be-a0ae-235a5bb6bbdd": {
+      "task": {
+        "id": "e12258a8-2db7-45be-a0ae-235a5bb6bbdd",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "justin212407",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "e24d1325-179f-40d8-9c29-7aa9cecf3e49": {
+      "task": {
+        "id": "e24d1325-179f-40d8-9c29-7aa9cecf3e49",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "chaitanyamedidar",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "e2cf490b-fb5e-4a1d-ba54-d100bbde8f85": {
+      "task": {
+        "id": "e2cf490b-fb5e-4a1d-ba54-d100bbde8f85",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "sleepingeight",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "e4979c57-0f9d-4e57-b17e-df779d63b328": {
+      "task": {
+        "id": "e4979c57-0f9d-4e57-b17e-df779d63b328",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "yugal07",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "e6affbc2-0250-41b6-ae11-affbe29f7106": {
+      "task": {
+        "id": "e6affbc2-0250-41b6-ae11-affbe29f7106",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "AdityaPimpalkar",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "e89d1e8e-cbbb-4bc9-a78c-241b1a134111": {
+      "task": {
+        "id": "e89d1e8e-cbbb-4bc9-a78c-241b1a134111",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "StLeoX",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "e951a9f1-b00b-4ce5-824c-b6b4245f9693": {
+      "task": {
+        "id": "e951a9f1-b00b-4ce5-824c-b6b4245f9693",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "katara-Jayprakash",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "e9f29e10-127c-44c6-909f-f3e06455ed20": {
+      "task": {
+        "id": "e9f29e10-127c-44c6-909f-f3e06455ed20",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Animesh-Parashar",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "ece989a9-9871-4c19-a724-4b9c310dde03": {
+      "task": {
+        "id": "ece989a9-9871-4c19-a724-4b9c310dde03",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "gitGurugu",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "ee552f33-d246-46c1-b8ca-1f19ad5540d9": {
+      "task": {
+        "id": "ee552f33-d246-46c1-b8ca-1f19ad5540d9",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Aman-Cool",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "eec78f40-2c9d-42f2-941d-19535bc910cb": {
+      "task": {
+        "id": "eec78f40-2c9d-42f2-941d-19535bc910cb",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Suhani95",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "ef13829a-798a-4261-b2c3-13f7954c2502": {
+      "task": {
+        "id": "ef13829a-798a-4261-b2c3-13f7954c2502",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "Vacant-lot07734",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "efcc3e65-8e67-426d-84cc-88e6a0c562be": {
+      "task": {
+        "id": "efcc3e65-8e67-426d-84cc-88e6a0c562be",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "grealish",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "efd24efc-e2aa-4a13-885c-5c645c52a62b": {
+      "task": {
+        "id": "efd24efc-e2aa-4a13-885c-5c645c52a62b",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "chengr4",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "f0b6118a-da10-41b5-931e-c3ab16ea446c": {
+      "task": {
+        "id": "f0b6118a-da10-41b5-931e-c3ab16ea446c",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "armistcxy",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "f1fc189a-0929-49fc-932b-096865323228": {
+      "task": {
+        "id": "f1fc189a-0929-49fc-932b-096865323228",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "apullo777",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "f61a1a02-2832-496c-826f-bb6f2505dd8f": {
+      "task": {
+        "id": "f61a1a02-2832-496c-826f-bb6f2505dd8f",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "kashmeertl",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "f79e3f62-5861-4e20-93f7-7bb0512f1f89": {
+      "task": {
+        "id": "f79e3f62-5861-4e20-93f7-7bb0512f1f89",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "anishbista60",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "f8a30aa5-603e-40b2-a80a-4d53f687f76d": {
+      "task": {
+        "id": "f8a30aa5-603e-40b2-a80a-4d53f687f76d",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "itzPranshul",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "f90fd38c-ca59-4f14-a365-96334331ebba": {
+      "task": {
+        "id": "f90fd38c-ca59-4f14-a365-96334331ebba",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "jim-junior",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "fb20fb8c-aded-40aa-9da4-460cbb44d0d9": {
+      "task": {
+        "id": "fb20fb8c-aded-40aa-9da4-460cbb44d0d9",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "indrajithekanayake",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term3-follow-up",
+        "weekOf": "2026-12-14"
+      },
+      "debug": "{\n  \"query\": \"query GetSummary($username: String!, $since: DateTime!, $until: DateTime!) {\\n    rateLimit {\\n        cost\\n        limit\\n        nodeCount\\n        remaining\\n        resetAt\\n        used\\n    }\\n    user(login:$username){\\n        login\\n        name\\n        contributionsCollection(from:$since, to:$until){\\n            startedAt\\n            endedAt\\n            hasAnyContributions\\n\\n            totalCommitContributions\\n            totalIssueContributions\\n            totalPullRequestContributions\\n            totalPullRequestReviewContributions\\n\\n            totalRepositoriesWithContributedCommits\\n            totalRepositoriesWithContributedIssues\\n\\n\\n            commitContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                url\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                }\\n            }\\n            issueContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                    nodes{\\n                        issue{\\n                            number\\n                        }\\n                    }\\n                }\\n            }\\n            pullRequestContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                    nodes{\\n                        pullRequest{\\n                            number\\n                        }\\n                    }\\n                }\\n            }\\n            pullRequestReviewContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                    nodes{\\n                        pullRequestReview{\\n                            url\\n                            pullRequest{\\n                                number\\n                            }\\n                        }\\n                    }\\n                }\\n            }\\n        }\\n    }\\n}\",\n  \"variables\": {\n    \"username\": \"indrajithekanayake\",\n    \"since\": \"2026-12-14T00:00:00.000Z\",\n    \"until\": \"2026-12-21T00:00:00.000Z\"\n  }\n}",
+      "nonCriticalError": {
+        "message": "Error in task fb20fb8c-aded-40aa-9da4-460cbb44d0d9: Request failed due to following response errors:\n - Could not resolve to a User with the login of 'indrajithekanayake'.. Headers: {\"access-control-allow-origin\":\"*\",\"access-control-expose-headers\":\"ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning\",\"connection\":\"close\",\"content-security-policy\":\"default-src 'none'\",\"content-type\":\"application/json; charset=utf-8\",\"date\":\"Tue, 22 Dec 2026 15:48:47 GMT\",\"referrer-policy\":\"origin-when-cross-origin, strict-origin-when-cross-origin\",\"server\":\"github.com\",\"strict-transport-security\":\"max-age=31536000; includeSubdomains; preload\",\"transfer-encoding\":\"chunked\",\"vary\":\"Accept-Encoding, Accept, X-Requested-With\",\"x-accepted-oauth-scopes\":\"repo\",\"x-content-type-options\":\"nosniff\",\"x-frame-options\":\"deny\",\"x-github-edge-region\":\"eastus\",\"x-github-media-type\":\"github.v3; format=json\",\"x-github-request-id\":\"8C10:50A24:66E642:74A532:6B2A9BDF\",\"x-oauth-scopes\":\"public_repo, read:org, read:user, repo:status, user:email\",\"x-ratelimit-limit\":\"5000\",\"x-ratelimit-remaining\":\"4949\",\"x-ratelimit-reset\":\"1797958027\",\"x-ratelimit-resource\":\"graphql\",\"x-ratelimit-used\":\"51\",\"x-xss-protection\":\"0\"}. Error: Could not resolve to a User with the login of 'indrajithekanayake'.. Data: {\"rateLimit\":{\"cost\":1,\"limit\":5000,\"nodeCount\":400,\"remaining\":4949,\"resetAt\":\"2026-12-22T16:47:07Z\",\"used\":51},\"user\":null}.",
+        "date": "2026-12-22T15:48:47.601Z"
+      }
+    },
+    "fbbad44c-5a33-432e-85d4-b64549922441": {
+      "task": {
+        "id": "fbbad44c-5a33-432e-85d4-b64549922441",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "amishhaa",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term1-follow-up",
+        "weekOf": "2026-12-14"
+      },
+      "debug": "{\n  \"query\": \"query GetSummary($username: String!, $since: DateTime!, $until: DateTime!) {\\n    rateLimit {\\n        cost\\n        limit\\n        nodeCount\\n        remaining\\n        resetAt\\n        used\\n    }\\n    user(login:$username){\\n        login\\n        name\\n        contributionsCollection(from:$since, to:$until){\\n            startedAt\\n            endedAt\\n            hasAnyContributions\\n\\n            totalCommitContributions\\n            totalIssueContributions\\n            totalPullRequestContributions\\n            totalPullRequestReviewContributions\\n\\n            totalRepositoriesWithContributedCommits\\n            totalRepositoriesWithContributedIssues\\n\\n\\n            commitContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                url\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                }\\n            }\\n            issueContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                    nodes{\\n                        issue{\\n                            number\\n                        }\\n                    }\\n                }\\n            }\\n            pullRequestContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                    nodes{\\n                        pullRequest{\\n                            number\\n                        }\\n                    }\\n                }\\n            }\\n            pullRequestReviewContributionsByRepository(maxRepositories:100){\\n                repository{\\n                    owner{\\n                        login\\n                    }\\n                    nameWithOwner\\n                    url\\n                }\\n                contributions(first:100){\\n                    pageInfo{\\n                        hasNextPage\\n                    }\\n                    totalCount\\n                    nodes{\\n                        pullRequestReview{\\n                            url\\n                            pullRequest{\\n                                number\\n                            }\\n                        }\\n                    }\\n                }\\n            }\\n        }\\n    }\\n}\",\n  \"variables\": {\n    \"username\": \"amishhaa\",\n    \"since\": \"2026-12-14T00:00:00.000Z\",\n    \"until\": \"2026-12-21T00:00:00.000Z\"\n  }\n}",
+      "nonCriticalError": {
+        "message": "Error in task fbbad44c-5a33-432e-85d4-b64549922441: Request failed due to following response errors:\n - Could not resolve to a User with the login of 'amishhaa'.. Headers: {\"access-control-allow-origin\":\"*\",\"access-control-expose-headers\":\"ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning\",\"connection\":\"close\",\"content-security-policy\":\"default-src 'none'\",\"content-type\":\"application/json; charset=utf-8\",\"date\":\"Tue, 22 Dec 2026 15:53:07 GMT\",\"referrer-policy\":\"origin-when-cross-origin, strict-origin-when-cross-origin\",\"server\":\"github.com\",\"strict-transport-security\":\"max-age=31536000; includeSubdomains; preload\",\"transfer-encoding\":\"chunked\",\"vary\":\"Accept-Encoding, Accept, X-Requested-With\",\"x-accepted-oauth-scopes\":\"repo\",\"x-content-type-options\":\"nosniff\",\"x-frame-options\":\"deny\",\"x-github-edge-region\":\"eastus\",\"x-github-media-type\":\"github.v3; format=json\",\"x-github-request-id\":\"8C16:57478:6D3990:7B07BD:6B2A9CE3\",\"x-oauth-scopes\":\"public_repo, read:org, read:user, repo:status, user:email\",\"x-ratelimit-limit\":\"5000\",\"x-ratelimit-remaining\":\"4830\",\"x-ratelimit-reset\":\"1797958027\",\"x-ratelimit-resource\":\"graphql\",\"x-ratelimit-used\":\"170\",\"x-xss-protection\":\"0\"}. Error: Could not resolve to a User with the login of 'amishhaa'.. Data: {\"rateLimit\":{\"cost\":1,\"limit\":5000,\"nodeCount\":400,\"remaining\":4830,\"resetAt\":\"2026-12-22T16:47:07Z\",\"used\":170},\"user\":null}.",
+        "date": "2026-12-22T15:53:07.511Z"
+      }
+    },
+    "fbe5a39d-909f-43f0-98cb-375d5b4f7e01": {
+      "task": {
+        "id": "fbe5a39d-909f-43f0-98cb-375d5b4f7e01",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "karimot96",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "fcfd7048-9c2f-4f99-af43-a4a903b003ef": {
+      "task": {
+        "id": "fcfd7048-9c2f-4f99-af43-a4a903b003ef",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "caesarsage",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    },
+    "fdd3e2c4-9261-4a7a-9fbe-309bf8d3e6d9": {
+      "task": {
+        "id": "fdd3e2c4-9261-4a7a-9fbe-309bf8d3e6d9",
+        "parentId": null,
+        "originatingTaskId": null,
+        "username": "StrikerEureka34",
+        "since": "2026-12-14T00:00:00.000Z",
+        "until": "2026-12-21T00:00:00.000Z",
+        "term": "lfx-2026-term2-follow-up",
+        "weekOf": "2026-12-14"
+      }
+    }
+  },
+  "errored": {},
+  "archived": {}
+}
