@@ -14,6 +14,21 @@ This project uses [cuttlecat](https://github.com/OpenTRFoundation/cuttlecat) to 
 The good thing about cuttlecat is that it is designed to be run in a GitHub Actions workflow.
 When there's a rate limit error, or when the process is interrupted, cuttlecat can continue from where it left off.
 
+### Tracking renamed GitHub accounts
+
+For a verified account, add the numeric `githubId` and GraphQL `githubNodeId`
+beside `username` in `programs.json` (GitHub's `databaseId` and `id` fields).
+Include the same IDs in the follow-up term. The fetcher queries the node
+directly and checks its numeric ID, so a later rename does not change whose
+activity is collected. Entries without a node ID still use a login lookup.
+
+List confirmed old logins in `previousUsernames` to associate existing weeks
+with the same ID. Do not use this for a different account. The rollup uses
+the original task to identify missing weeks and prefers a successful result
+over a null one for the same term, ID and week. To fill gaps, rerun the
+affected date range as below, then rebuild the summaries. Keep the original
+fetch files. Run `node --test` to check both steps offline.
+
 ## Output
 
 - `000-build-programs` directory contains the list of mentorship programs, including the old ones that ended. It also contains separate files for each program.
