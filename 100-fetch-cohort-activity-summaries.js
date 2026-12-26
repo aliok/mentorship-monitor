@@ -40,8 +40,13 @@ if (!startDate && !endDate) {
     }
 }
 
-// language=GraphQL
-const QUERY = `query GetSummary($username: String!, $since: DateTime!, $until: DateTime!) {
+// Cuttlecat creates tasks synchronously. Query a pinned node directly so
+// a rename doesn't require an extra lookup (or a race with login reuse).
+function summaryQuery(byId) {
+    const identity = byId ? "$nodeId: ID!" : "$username: String!";
+    const lookup = byId ? "user: node(id: $nodeId)" : "user(login: $username)";
+    // language=GraphQL
+    return `query GetSummary(${identity}, $since: DateTime!, $until: DateTime!) {
     rateLimit {
         cost
         limit
@@ -50,7 +55,10 @@ const QUERY = `query GetSummary($username: String!, $since: DateTime!, $until: D
         resetAt
         used
     }
-    user(login:$username){
+    ${lookup} { ...Activity }
+}
+fragment Activity on User {
+        databaseId
         login
         name
         contributionsCollection(from:$since, to:$until){
@@ -147,8 +155,11 @@ const QUERY = `query GetSummary($username: String!, $since: DateTime!, $until: D
                 }
             }
         }
-    }
 }`;
+}
+
+const QUERY_BY_LOGIN = summaryQuery(false);
+const QUERY_BY_ID = summaryQuery(true);
 
 export default class FetchCohortActivitySummariesCommand {
 
@@ -202,6 +213,8 @@ export default class FetchCohortActivitySummariesCommand {
                         originatingTaskId: null,
                         //
                         username: username,
+                        githubId: mentee.githubId,
+                        githubNodeId: mentee.githubNodeId,
                         since: currentWeekStart,
                         until: currentWeekEnd,
                         // to pass along to the output
@@ -228,14 +241,14 @@ export class FetchCohortActivitySummariesTask extends Task {
     }
 
     getGraphqlQuery() {
-        return QUERY;
+        return this.spec.githubNodeId ? QUERY_BY_ID : QUERY_BY_LOGIN;
     }
 
     buildQueryParameters() {
         return {
-            "username": this.spec.username,
-            "since": this.spec.since.toISOString(),
-            "until": this.spec.until.toISOString(),
+            ...(this.spec.githubNodeId ? {nodeId: this.spec.githubNodeId} : {username: this.spec.username}),
+            since: new Date(this.spec.since).toISOString(),
+            until: new Date(this.spec.until).toISOString(),
         };
     }
 
@@ -267,9 +280,17 @@ export class FetchCohortActivitySummariesTask extends Task {
     }
 
     saveOutput(context, output) {
+        const {username, githubId} = this.spec;
+        let mentee = output.user;
+        if (mentee && githubId != null && mentee.databaseId !== githubId) {
+            context.logger.warn(`Skipping ${username}: expected GitHub ID ${githubId}, got ${mentee.databaseId}`);
+            mentee = null;
+        }
         context.currentRunOutput.push({
             taskId: this.getId(context), result: {
-                mentee: output.user,
+                username,
+                githubId: githubId ?? mentee?.databaseId ?? null,
+                mentee,
                 term: this.spec.term,
                 weekOf: this.spec.weekOf,
             },
